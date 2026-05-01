@@ -1,0 +1,9 @@
+node_modules
+dist
+.git
+.cursor
+*.log
+.env
+.env.*
+!.env.example
+react-example-0.0.0.tgz
